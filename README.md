@@ -23,7 +23,7 @@ La app no recopila datos de nadie, incluidos menores de edad.
 Si esta política cambia se publicará aquí con nueva fecha.
 
 ## Contacto
-Abre un issue en <https://github.com/robb-roman/moonlight_desktop/issues>.
+Abre un issue en <https://github.com/robb-roman/moonlight-desktop-site/issues>.
 
 ---
 
@@ -37,4 +37,4 @@ Moonlight Desktop shows your own PC desktop and your own phone screen inside you
 - **Network:** the app only connects to the PC/phone you choose, over your local network (Wi-Fi/LAN) or USB-C to the phone. Local discovery uses multicast and stays inside your network. Video, audio and input go directly between your devices, never through developer or third-party servers. Local traffic is not HTTPS; use trusted networks.
 - **Stored on the headset:** local preferences only; removed on uninstall.
 - **Children:** no data is collected from anyone.
-- **Contact:** open an issue at <https://github.com/robb-roman/moonlight_desktop/issues>.
+- **Contact:** open an issue at <https://github.com/robb-roman/moonlight-desktop-site/issues>.
